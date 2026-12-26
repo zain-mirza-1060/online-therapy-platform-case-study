@@ -2,7 +2,7 @@
 
 > A large Django application that delivers structured online mental-health therapy programs to patients, with tools for therapists, supervisors and administrators.
 
-**Period:** Dec 2019 – Feb 2021 · **Role:** <!-- your role --> · **Team:** <!-- team size -->
+**Period:** Dec 2019 – Feb 2021 · **Role:** Backend Engineer · **Team:** Product engineering team
 
 ## Overview
 
@@ -12,9 +12,9 @@ Each clinical capability is built as its own self-contained application inside a
 
 ## My contribution
 
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
+- Built and maintained Django apps for clinical therapy features in a modular monolith
+- Worked on the security model, including 2FA across admin and API, and the extended CMS permissions layer
+- Implemented background jobs for integrations, with factory-based tests and CI linting
 
 ## Architecture
 
